@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  margin: 0;
+}
+
+header {
+  background: #1f4e79;
+  color: white;
+  padding: 20px 30px;
+}
+
+header h1 {
+  margin: 0 0 5px 0;
+  font-size: 26px;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #1f4e79;
+}
+
+/* ===== PAINEL ===== */
+
+#painel {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #eaf1f8;
+  padding: 15px 25px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 140px;
+  flex: 1;
+}
+
+.card span {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.card p {
+  margin: 5px 0 0 0;
+}
+
+.card.alerta {
+  background: #ffdddd;
+  color: #b00000;
+}
+
+/* ===== FORMULÁRIOS ===== */
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+input,
+select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 16px;
+  background: #1f4e79;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #163a5a;
+}
+
+/* ===== TABELAS ===== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #eaf1f8;
+}
+
+.linha-atrasada {
+  background: #fff0f0;
+}
+
+.linha-alta {
+  background: #fff4e0;
+  font-weight: bold;
+}
+
+.btn-excluir {
+  background: #c0392b;
+  padding: 5px 10px;
+}
+
+.btn-excluir:hover {
+  background: #96281b;
+}
